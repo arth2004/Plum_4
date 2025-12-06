@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "title": "Basic Dental Coverage",
+    "category": "Dental",
+    "description": "Routine cleanings and checkups",
+    "coverage": "80% coverage",
+    "icon": "🦷"
+  },
+  {
+    "id": "2",
+    "title": "Premium Dental Plus",
+    "category": "Dental",
+    "description": "Includes cosmetic and major procedures",
+    "coverage": "90% coverage",
+    "icon": "✨"
+  },
+  {
+    "id": "3",
+    "title": "Family Dental Plan",
+    "category": "Dental",
+    "description": "Coverage for the whole family",
+    "coverage": "85% coverage",
+    "icon": "👨‍👩‍👧‍👦"
+  },
+  {
+    "id": "4",
+    "title": "Vision Essentials",
+    "category": "Vision",
+    "description": "Annual eye exams and glasses",
+    "coverage": "75% coverage",
+    "icon": "👓"
+  },
+  {
+    "id": "5",
+    "title": "Premium Vision Care",
+    "category": "Vision",
+    "description": "Includes contacts and LASIK coverage",
+    "coverage": "88% coverage",
+    "icon": "🔍"
+  },
+  {
+    "id": "6",
+    "title": "Mental Health Support",
+    "category": "Mental Health",
+    "description": "Therapy and counseling sessions",
+    "coverage": "100% coverage",
+    "icon": "🧠"
+  },
+  {
+    "id": "7",
+    "title": "Wellness Mental Health",
+    "category": "Mental Health",
+    "description": "Preventive mental health programs",
+    "coverage": "100% coverage",
+    "icon": "💜"
+  },
+  {
+    "id": "8",
+    "title": "OPD Basic",
+    "category": "OPD",
+    "description": "Outpatient department services",
+    "coverage": "70% coverage",
+    "icon": "⚕️"
+  },
+  {
+    "id": "9",
+    "title": "OPD Comprehensive",
+    "category": "OPD",
+    "description": "Extensive outpatient coverage",
+    "coverage": "85% coverage",
+    "icon": "🏥"
+  }
+]
